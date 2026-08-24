@@ -1,0 +1,6 @@
+{
+  "name": "Virtual DJ Video & Audio Mix",
+  "description": "A high-performance mobile-optimized Virtual DJ deck with dual video and audio mixing, scratch jog wheels, video transition FX, EQ, hot cues, loops, sampler pads, and mix recording.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
